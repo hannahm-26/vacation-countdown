@@ -44,7 +44,7 @@ export default function Home() {
     defaultValues: {
       dateRange: {
         start: today(getLocalTimeZone()),
-        end: parseDate("2026-09-06"),
+        end: parseDate("2027-02-27"),
       },
     },
   });
