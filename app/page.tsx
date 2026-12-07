@@ -90,7 +90,7 @@ export default function Home() {
       <main className="main">
         <div className="basic-alignment">
           <ThemeChecker />
-          <Text className="heading-landing">Japan Trip Countdown</Text>
+          <Text className="heading-landing">Malaysia Trip Countdown</Text>
         </div>
         <Form onSubmit={handleSubmit(onSubmit)}>
           <ContentWrapper>
