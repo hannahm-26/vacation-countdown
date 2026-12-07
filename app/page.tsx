@@ -83,7 +83,7 @@ export default function Home() {
 
     return countAllDays(startDate, endDate);
   }, [dateRange]);
-  const target = new Date("2026-09-06T14:00:00+02:00"); // CEST = UTC+2
+  const target = new Date("2027-02-27T14:00:00+02:00"); // CEST = UTC+2
 
   return (
     <div>
